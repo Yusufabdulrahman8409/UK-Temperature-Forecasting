@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+statsmodels
+scikit-learn
+xgboost
+joblib
+scipy
+requests
+seaborn
